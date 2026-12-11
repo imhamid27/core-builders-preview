@@ -72,14 +72,27 @@ async function story() {
 }
 
 async function home() {
-  const { builders } = await get('stories/index.json');
+  const { builders, more = [] } = await get('stories/index.json');
   const list = (await Promise.allSettled(builders.map(async slug => ({ slug, ...await get(`stories/${slug}.json`) })))).filter(r => r.status === 'fulfilled').map(r => r.value);
-  $('#list').innerHTML = list.map(({ slug, meta, blocks }, i) => {
+  $('#list').innerHTML = list.map(({ slug, meta, blocks }) => {
     const c = meta.card || {}, hero = blocks.find(b => b.type === 'hero') || {};
-    return `<a class="story ${color(c.color)} reveal" href="index.html?story=${encodeURIComponent(slug)}">
+    return `<a class="story ${color(c.color)} reveal" data-kind="Long read" href="index.html?story=${encodeURIComponent(slug)}">
       <div class="art">${(c.props || []).slice(0, 3).map((p, k) => `<img class="prop p${k}" src="${esc(p)}" alt="">`).join('')}</div>
-      <div class="info"><p class="kicker">Story ${String(builders.length - i).padStart(2, '0')} · ${esc(c.company)}</p><h2>${esc(meta.title)}</h2><p>${esc(hero.dek)}</p><p class="meta"><span>${esc(c.founder)}</span><span>${esc(meta.readMinutes)} min read</span></p><span class="go">Read the story →</span></div></a>`;
-  }).join('') + `<div class="soon"><p class="kicker">Next</p><h3>The next builder’s story lands here.</h3></div>`;
+      <div class="info"><p class="kicker">Long read · ${esc(c.company)}</p><h2>${esc(meta.title)}</h2><p>${esc(hero.dek)}</p><p class="meta"><span>${esc(c.founder)}</span><span>${esc(meta.readMinutes)} min read</span><span>${esc(meta.date)}</span></p><span class="go">Read the story →</span></div></a>`;
+  }).join('');
+  $('#more').innerHTML = more.map((m, i) => `<a class="tile ${COLORS[i % 3]} reveal" data-kind="${esc(m.kind)}" href="${esc(m.url)}" target="_blank" rel="noopener">
+      <div class="shot-img">${img(m.image)}</div>
+      <div class="info"><p class="kicker">${esc(m.kind)} · ${esc(m.company || m.person)}</p><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p><p class="meta"><span>${esc(m.person)}</span><span>${esc(m.date)}</span></p></div></a>`).join('');
+  $('#archive').hidden = !more.length;
+  const kinds = ['All', ...new Set($$('[data-kind]').map(e => e.dataset.kind))];
+  const bar = $('#filters');
+  bar.innerHTML = kinds.map((k, i) => `<button type="button" aria-pressed="${!i}" data-f="${esc(k)}">${esc(k)}</button>`).join('');
+  bar.onclick = e => {
+    const f = e.target.dataset.f; if (!f) return;
+    $$('button', bar).forEach(b => b.setAttribute('aria-pressed', b === e.target));
+    $$('[data-kind]').forEach(c => { c.hidden = f !== 'All' && c.dataset.kind !== f; c.classList.add('in'); });
+    $('#archive').hidden = !$$('#more .tile').some(t => !t.hidden);
+  };
 }
 
 /* chapter marker (corner button + list) and the dash progress in the top bar */

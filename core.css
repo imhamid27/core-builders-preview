@@ -159,7 +159,7 @@ cite{display:block;margin-top:1rem;font-style:normal;font-size:.875rem;opacity:.
 .reveal.in{opacity:1;transform:none}
 
 /* Builders home */
-.mast{padding:calc(60px + var(--space)) 0 var(--space);background:#fbf6ec var(--grain)}
+.mast{padding:calc(60px + var(--space)*.6) 0 calc(var(--space)*.5);background:#fbf6ec var(--grain)}
 .mast h1{font-size:clamp(3.6rem,15vw,13rem);line-height:.95;letter-spacing:-.035em}
 .mast h1 i{display:inline-block;width:.3em;height:.12em;border-radius:1em;background:var(--biz);margin-left:.08em}
 .mast p{max-width:32em;margin-top:1.2rem}
@@ -175,8 +175,23 @@ cite{display:block;margin-top:1rem;font-style:normal;font-size:.875rem;opacity:.
 .story h2{font-size:clamp(1.6rem,2vw + 1rem,3rem);margin:.6em 0}
 .story .meta{margin:1.4rem 0}
 .go{display:inline-block;background:var(--ink);color:#fff;border-radius:99px;padding:.7rem 1.4rem;font-size:.9375rem;font-weight:600}
-.soon{border:3px dashed #07070730;border-radius:28px;padding:clamp(2rem,5vw,4rem);text-align:center}
-.soon h3{margin-top:.5rem}
+[hidden]{display:none!important}
+#filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
+#filters button{font:600 .875rem var(--sans);padding:.65rem 1.3rem;border-radius:99px;border:1.5px solid #07070733;background:none;color:var(--ink);cursor:pointer}
+#filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+#archive{padding-bottom:var(--space)}
+#archive>h2{font-size:clamp(1.6rem,2vw + 1rem,2.6rem);border-top:3px solid var(--ink);padding-top:1.2rem;margin-bottom:2rem}
+#more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,26rem),1fr));gap:clamp(24px,3vw,44px)}
+.tile{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 24px 48px -34px #0008}
+.shot-img{aspect-ratio:1200/630;overflow:hidden;background:var(--c);border-bottom:6px solid var(--c)}
+.shot-img img{width:100%;height:100%;object-fit:cover;transition:scale .5s}
+.tile:hover img{scale:1.04}
+.tile .info{display:flex;flex-direction:column;flex:1;padding:clamp(1.2rem,2.4vw,2rem);font-size:1rem}
+.tile h3{font-size:clamp(1.25rem,.8vw + 1rem,1.6rem);margin:.6rem 0 .7rem}
+.tile .meta{margin-top:auto;padding-top:1.2rem}
+.foot{background:var(--ink);color:#fff;padding:3rem 0;font-weight:600}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.foot img{height:30px}
 
 @media (max-width:899px){
   .b-hero{display:block;padding-top:60px;min-height:0}

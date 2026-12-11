@@ -1,1 +1,45 @@
-{"builders": ["marsil"]}
+{
+ "builders": ["marsil"],
+ "more": [
+  {
+   "url": "https://www.thecore.in/podcasts/how-tvf-built-hits-like-panchayat-gullak-and-kota-factory-875079",
+   "kind": "Podcast",
+   "person": "Vijay Koshy",
+   "company": "TVF",
+   "title": "How TVF Built Hits Like Panchayat, Gullak and Kota Factory",
+   "dek": "TVF has made over 50 shows, with 16–18 of them running for three seasons or more, says Vijay Koshy.",
+   "image": "https://www.thecore.in/h-upload/2026/12/02/1109217-vijay-koshy-thumbnaills.jpg",
+   "date": "2 Dec 2026"
+  },
+  {
+   "url": "https://www.thecore.in/podcasts/why-the-future-of-cinema-needs-writers-first-with-sidharth-jain-836220",
+   "kind": "Podcast",
+   "person": "Sidharth Jain",
+   "company": "",
+   "title": "Why the Future of Cinema Needs Writers First with Sidharth Jain",
+   "dek": "Insights on script development in Indian cinema.",
+   "image": "https://www.thecore.in/h-upload/2025/05/30/1060647-tmr-e10-1200x630.jpg",
+   "date": "30 May 2025"
+  },
+  {
+   "url": "https://www.thecore.in/podcasts/the-man-who-built-indias-first-data-centre-832591",
+   "kind": "Podcast",
+   "person": "Sharad Sanghi",
+   "company": "",
+   "title": "The Man Who Built India’s First Data Centre",
+   "dek": "Sharad Sanghi on power, AI and the future.",
+   "image": "https://www.thecore.in/h-upload/2025/03/30/1053725-e544-1200x630.jpg",
+   "date": "31 Mar 2025"
+  },
+  {
+   "url": "https://www.thecore.in/business/in-30-years-succeeded-twice-and-failed-30-times-netcores-rajesh-jain-on-his-entrepreneurship-journey",
+   "kind": "Interview",
+   "person": "Rajesh Jain",
+   "company": "Netcore",
+   "title": "‘In 30 Years, Succeeded Twice And Failed 30 Times’: Netcore’s Rajesh Jain On His Entrepreneurship Journey",
+   "dek": "The dotcom pioneer on a journey that began in the 1990s with IndiaWorld.",
+   "image": "https://www.thecore.in/thecore/media/post_banners/sVXQz1kHYzfE8KRPXpFK.jpg",
+   "date": "29 Jul 2023"
+  }
+ ]
+}
