@@ -1,0 +1,423 @@
+{
+ "meta": {
+  "title": "How One Mumbai Woman Built A Rs 50-Crore Business In Global Haute Couture",
+  "slug": "marsil-exports",
+  "byline": "The Core",
+  "readMinutes": 9,
+  "date": "Dec 2026",
+  "card": {
+   "company": "Marsil Exports",
+   "founder": "Mona Lalwani",
+   "props": [
+    "assets/art/hoop.svg",
+    "assets/art/spool.svg",
+    "assets/art/tag.svg"
+   ],
+   "color": "biz"
+  }
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "eyebrow": "The Core Special",
+   "title": "How One Mumbai Woman Built A Rs 50-Crore Business In Global Haute Couture",
+   "accentWord": "Rs 50-Crore",
+   "dek": "From late-night airport handovers to 990 artisans and 100 global clients, Mona Lalwani built a Mumbai embroidery business into a luxury fashion mainstay.",
+   "props": [
+    "assets/art/hoop.svg",
+    "assets/art/spool.svg",
+    "assets/art/tag.svg",
+    "assets/art/shirt.svg"
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "“He’s wearing a red shirt.”",
+   "short": "The handover",
+   "color": "biz"
+  },
+  {
+   "type": "stage",
+   "steps": [
+    {
+     "text": "In the early days of Marsil Exports, a Mumbai-based company that hand-embroiders pieces for international fashion brands, founder Mona Lalwani remembers rushing to the airport several times, sometimes as late as 2 am.",
+     "image": "assets/art/plane.svg",
+     "alt": "Aeroplane"
+    },
+    {
+     "text": "This was the 1980s. International courier services didn’t exist yet, so she sent packages through people travelling by air. Mona would hand them fifty dollars and call her client’s representative from a pay phone. “He’s wearing a red shirt,” she would say. “Take the package from him.”",
+     "image": "assets/art/shirt.svg",
+     "alt": "Red shirt"
+    },
+    {
+     "text": "She remembers an incident when she labelled a package as ‘Not For Sale’. US Customs ignored the label. They took their scissors and cut the piece in half, destroying the embroidery. The woman on the other end called Mona crying. Lalwani and her team had to start from scratch.",
+     "image": "assets/art/tag.svg",
+     "alt": "Parcel tag marked Not For Sale"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "Lalwani, now 84 years old, told me over a video call that she founded Marsil in 1982 out of necessity. In 1982, Mona had one client and one person working alongside her. Over the next four decades, the company went on to serve 654 clients."
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "1982",
+     "label": "Founded",
+     "accent": "biz"
+    },
+    {
+     "value": "990",
+     "label": "Employees",
+     "accent": "fin"
+    },
+    {
+     "value": "100",
+     "label": "Active clients",
+     "accent": "tech"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "Today, it has more than 100 active international clients, primarily in France, Italy, the US and the UK. Its business is entirely export-oriented, with Europe and the US each accounting for roughly half of its markets. As of December 2026, Marsil employs approximately 990 people directly across 17 production units."
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "Building from the ground up",
+   "short": "Ground up",
+   "color": "fin"
+  },
+  {
+   "type": "split",
+   "side": "left",
+   "paragraphs": [
+    "Marsil Exports was established under dire circumstances. Her husband's company supplied chemicals and dyes to Mumbai's textile mills. A major strike in 1982 disrupted the industry. As the mills shut down or were taken over by the government, his business collapsed, leaving the family bankrupt.",
+    "Lalwani was still finishing her MA in English Literature when a college friend who was already importing embroidered pieces from India called her from New York. He was sourcing for high-end American designers like Halston, Bill Blass, Oscar de la Renta, Mary McFadden and Carolina Herrera, and kept receiving the wrong colours from his existing suppliers.",
+    "“He would ask for orange and get pink or blue,” she said. He needed someone in Mumbai who could understand exactly what he wanted and source it reliably. So he asked Lalwani, who was hesitant at first, but eventually agreed."
+   ],
+   "caption": "Sample illustration — replace with a real photo",
+   "image": "assets/art/spool.svg",
+   "alt": "Spool of thread"
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "But being a woman made it almost impossible to secure a bank loan to get started. She even offered to put up her jewellery as collateral, but the banks refused. Her friend gave her some initial capital and told her to begin on the side as she pursued her degree."
+   ]
+  },
+  {
+   "type": "quote",
+   "quote": "I was lean, mean and hungry.",
+   "cite": "Mona Lalwani, to The Core"
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "“I was lean, mean and hungry,” she told The Core. She had also enjoyed embroidery and used to make her kids’ clothes. “My hobby became my work,” she added.",
+    "In the early years, Mona was effectively a one-woman operation. She would work directly with the workshops, sitting alongside artisans to develop samples until they matched what the client had asked for. The process began with a single showpiece. Once a designer presented it on the runway and orders came in, the brand would send paper patterns for the actual production.",
+    "There was little room for error. Her friend had approached her precisely because his earlier suppliers couldn't get even basic colour specifications right."
+   ]
+  },
+  {
+   "type": "collage",
+   "images": [
+    {
+     "image": "assets/art/swatch.svg",
+     "caption": "Colour matching"
+    },
+    {
+     "image": "assets/art/cover.svg",
+     "caption": "Developing a sample"
+    },
+    {
+     "image": "assets/art/runway.svg",
+     "caption": "The showpiece"
+    }
+   ],
+   "note": "Sample artwork, not Marsil pieces"
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "Lalwani initially worked with three workshops introduced by her friend, but moved on within a year because they charged too much and delivered poor-quality work. She gradually built her own network of suppliers, most of them small workshops in Mumbai's slums.",
+    "The arrangement with brands was not always straightforward, Lalwani said. Brands would get almost the entire garment made in India, leaving only the final seam to be stitched in Italy or France so that the garment could carry a \"Made in Italy\" or \"Made in France\" label.",
+    "This practice has continued even today. While there is greater awareness of Indian craftsmanship, brands are still reluctant to disclose who made the embroidery, preferring to portray the work as European.",
+    "The business was relatively straightforward in those early years. Margins were healthier, timelines were more relaxed and Lalwani had built a network of workshops she could rely on. Over time, her daughters, Renuka Advani and Sharmila Thapar, joined the business. But as the company grew, so did the demands of its international clients."
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Four decades on one line",
+   "events": [
+    {
+     "year": 1982,
+     "title": "Marsil is founded",
+     "text": "One client, one person alongside Mona, after a mill strike bankrupts the family business.",
+     "accent": "biz"
+    },
+    {
+     "year": 2009,
+     "title": "The first factory",
+     "text": "A German auditor says they would fail, then helps set up a 1,400 sq ft unit.",
+     "accent": "fin"
+    },
+    {
+     "year": 2019,
+     "title": "Marsil Exports & Imports LLP",
+     "text": "The current legal entity is incorporated.",
+     "accent": "tech"
+    },
+    {
+     "year": 2021,
+     "title": "Rs 48.5 crore",
+     "text": "Revenue reported in public filings for FY 2020-21.",
+     "accent": "fin"
+    },
+    {
+     "year": 2025,
+     "title": "45,628 pieces shipped",
+     "text": "From 17 production units and a library of about 66,500 swatches.",
+     "accent": "biz"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "From karkhanas to factories",
+   "short": "The factory",
+   "color": "tech"
+  },
+  {
+   "type": "split",
+   "side": "right",
+   "paragraphs": [
+    "In 2009, almost three decades after Marsil’s inception, a German client came to audit them. Their work was still happening in a basement. The auditor laughed and said he could not even begin the audit because they would fail. He then helped them set up a 1,400-square-foot unit–a proper factory.",
+    "That was the start of running the place like an organised operation instead of a collection of small workshops. Over time, Marsil expanded to 17 production units, bringing its operations under a more formal manufacturing structure."
+   ],
+   "caption": "Sample illustration — replace with a real photo",
+   "image": "assets/art/chair.svg",
+   "alt": "A chair"
+  },
+  {
+   "type": "stage",
+   "heading": "Running a factory",
+   "steps": [
+    {
+     "heading": "A locked door at 9:30.",
+     "text": "With the first factory, it became essential to regularise the workforce. In India, at the time, there was a “chalega” attitude, Renuka says. Workers showed up when it was convenient for them. The factory often began work at 11 am instead of 9:30 am.",
+     "big": "9:31",
+     "label": "Arrive after this and go home unpaid",
+     "quote": {
+      "text": "Anyone who came after 9:31 was sent home unpaid.",
+      "cite": "A German technician, recommended by a client"
+     }
+    },
+    {
+     "heading": "Weekly cash became monthly pay.",
+     "text": "Under the old karkhana system, artisans were accustomed to receiving cash every week. Marsil moved them to monthly salaries, but many struggled with the longer gap. The company began giving advances against salaries to help them cover rent and food.",
+     "big": "30",
+     "label": "Days between salaries, replacing weekly cash"
+    },
+    {
+     "heading": "Chairs and tables, not floors.",
+     "text": "The company says it has moved its workers away from embroidering while seated on the floor, giving them chairs and tables instead.",
+     "image": "assets/art/chair.svg",
+     "alt": "A chair"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "The workforce also draws heavily from outside Mumbai. Around 67% of Marsil's artisans come from other parts of the country, particularly Bihar and Kolkata, according to Renuka. The company says its artisans stay for an average of seven years. Many have worked with Marsil for over 20 years, while several employees have been with the organisation for more than 25 years.",
+    "The company says that it has moved its workers away from the traditional practice of embroidering while seated on the floor, providing them with chairs and tables instead."
+   ]
+  },
+  {
+   "type": "chart",
+   "kind": "share",
+   "title": "Where the artisans come from",
+   "note": "Share of artisans, according to the company",
+   "items": [
+    {
+     "label": "From other parts of India, particularly Bihar and Kolkata",
+     "value": 67
+    },
+    {
+     "label": "Rest",
+     "value": 33
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "From one client to a hundred",
+   "short": "The clients",
+   "color": "biz"
+  },
+  {
+   "type": "dots",
+   "total": 100,
+   "lit": 100,
+   "first": 1,
+   "big": "100+",
+   "title": "Active clients today",
+   "note": "Each dot is a client. In 1982 there was one."
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "Today, the business has only gotten harder. Margins have come under pressure as more suppliers enter the market and luxury brands become increasingly demanding. Renuka describes the change bluntly: \"Ours was decent. Now it's indecent.\"",
+    "She estimates that around 10 companies operate at a comparable scale, competing for the same international clients. At the same time, luxury brands have been squeezing manufacturers as their own businesses face pressure.",
+    "Some brands, including groups such as Kering and LVMH, have also pushed suppliers to pay workers a living wage, a requirement Marsil says it has been happy to adopt. But there is a catch: brands offer no guarantees of consistent business. \"There is no consistency in the work. Sometimes it's busy and sometimes there's nothing,\" Renuka says."
+   ]
+  },
+  {
+   "type": "chart",
+   "kind": "share",
+   "title": "Where the work goes",
+   "note": "Approximate split of markets",
+   "items": [
+    {
+     "label": "Europe",
+     "value": 50
+    },
+    {
+     "label": "United States",
+     "value": 50
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "A brand that accounts for 20% of Marsil's business in one season can drop embroidery entirely the next because its creative director decides against it. The company therefore tries to maintain a wide client base to keep its workforce occupied and its production units running.",
+    "The current legal entity, Marsil Exports & Imports LLP, was incorporated in 2019. Public filings [show](https://www.thecompanycheck.com/company/marsil-exports-imports-llp/AAP-5944) revenue of Rs 48.5 crore in FY 2020-21. More recent summaries of the same filings put annual [revenue](https://www.thecompanycheck.com/company/marsil-exports-imports-llp/AAP-5944) in the Rs 50-100 crore range for the year ended March 2025."
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "Helter-skelter, made to order",
+   "short": "The craft",
+   "color": "tech"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "66500",
+     "label": "Swatches in the archive",
+     "accent": "tech"
+    },
+    {
+     "value": "45628",
+     "label": "Pieces shipped, 2025",
+     "accent": "biz"
+    },
+    {
+     "value": "17",
+     "label": "Production units",
+     "accent": "fin"
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "side": "left",
+   "paragraphs": [
+    "Renuka says Marsil's advantage lies in how quickly it can respond to clients. Creative directors often send designs just days before a show. “And then we are running helter-skelter to make it happen,” said Renuka.",
+    "The company relies on direct communication with clients and regularly shares work in progress to ensure that last-minute changes can be accommodated. Technology has made this easier. In the 1980s, Lalwani depended on intermediaries to communicate with clients who did not speak English. Today, video calls, WhatsApp and direct communication with international brands have made much of that arrangement unnecessary."
+   ],
+   "caption": "Sample illustration — replace with a real photo",
+   "image": "assets/art/hoop.svg",
+   "alt": "Embroidery hoop"
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "Over the years, Marsil has built a substantial creative archive. It now holds approximately 66,500 original embroidery swatches, accumulated over more than four decades. These serve as a reference library for the company's in-house teams and international clients. In 2025, it manufactured and shipped 45,628 embroidered pieces. The number of pieces shipped doesn’t reflect the complexity of the work. A single intricate couture piece can require hundreds of hours of craftsmanship.",
+    "The work itself has also changed. Under Renuka and Sharmila, they have done all kinds of experimental pieces: a baby made of crystals, 3D-printed elements, chrome-plated surfaces that they then embroidered, and a three-dimensional heart that beat on the runway.",
+    "Renuka recounts a story of one designer who arrived with two weeks left and said he had a wooden collection. When she pushed back that Marsil didn’t do carpentry, the client was insistent. So they bought saws, taught the beaders how to cut wood, and finished the pieces."
+   ]
+  },
+  {
+   "type": "image",
+   "image": "assets/art/runway.svg",
+   "alt": "Sample embroidery artwork",
+   "caption": "Sample illustration — replace with a real photo"
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "“What I see Renuka making today is mind-blowing,” Mona says. “In the ’80s it was basic.” Brands are also somewhat more willing to acknowledge Indian work than they were in the 1980s, and they pay better for the highest-level embroidery, Renuka says."
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "Who inherits the craft?",
+   "short": "The future",
+   "color": "biz"
+  },
+  {
+   "type": "dots",
+   "total": 100,
+   "lit": 1,
+   "big": "1 in 100",
+   "title": "Artisans who want their children in the trade",
+   "note": "Beading artisans have an average age of 40."
+  },
+  {
+   "type": "text",
+   "paragraphs": [
+    "Still, the future of this workforce remains uncertain. Marsil's beading artisans have an average age of 40. When Renuka asks workers whether they would want their children to enter the profession, only about one in 100 says yes. Most want their children to pursue white-collar jobs.",
+    "For a company that has spent four decades building a business around Indian craftsmanship, that is an unsettling prospect. \"That, to me, is my biggest fear for the future of this industry,\" Renuka says."
+   ]
+  },
+  {
+   "type": "quote",
+   "quote": "My hands are full.",
+   "cite": "Mona Lalwani, on starting her own brand"
+  },
+  {
+   "type": "columns",
+   "title": "Three things to take away",
+   "items": [
+    {
+     "label": "Business",
+     "heading": "Responsiveness is the product.",
+     "text": "Designs arrive days before a show. A wide client base, direct communication and work-in-progress sharing keep 17 units busy when a single brand can vanish."
+    },
+    {
+     "label": "Finance",
+     "heading": "Margins shrank as the work got harder.",
+     "text": "Rs 48.5 crore in FY 2020-21, and a Rs 50-100 crore range by March 2025. Brands push living wages but offer no guarantee of volume."
+    },
+    {
+     "label": "Technology",
+     "heading": "Craft meets new materials.",
+     "text": "3D-printed elements, chrome-plated surfaces, a beating heart on the runway, and video calls where intermediaries once stood."
+    }
+   ]
+  },
+  {
+   "type": "credits",
+   "people": [
+    {
+     "role": "Words",
+     "name": "The Core"
+    },
+    {
+     "role": "Illustrations",
+     "name": "Placeholder artwork"
+    }
+   ]
+  }
+ ]
+}

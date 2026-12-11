@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/icon-black.svg">
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="core.css">
+<title>The Core</title>
+</head>
+<body data-story="marsil">
+<header class="top">
+  <a class="logo" href="builders.html" aria-label="The Core home"><img src="assets/logo-h-white.svg" alt=""></a>
+  <a class="section" href="builders.html">Builders</a>
+  <div id="segments" aria-hidden="true"></div>
+  <button id="share" type="button">Share</button>
+</header>
+<main></main>
+<nav id="chapters" aria-label="Chapters" hidden><ol></ol></nav>
+<button id="marker" type="button" aria-label="Chapters" aria-expanded="false"><small>CH</small><b>01</b></button>
+<script src="core.js"></script>
+<script>
+document.getElementById('share').onclick = async e => {
+  try { if (navigator.share) await navigator.share({ title: document.title, url: location.href });
+    else { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Link copied'; } } catch {}
+};
+</script>
+</body>
+</html>
