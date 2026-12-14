@@ -1,0 +1,50 @@
+{
+ "meta": {"title": "Block kit: every building block", "slug": "kit", "byline": "Sample data", "readMinutes": 8, "date": "Demo", "color": "fin",
+   "section": {"name": "Markets", "url": "https://www.thecore.in/"}},
+ "blocks": [
+  {"type": "hero", "eyebrow": "Developer demo", "title": "Every block, with sample data", "accentWord": "sample", "dek": "All names, numbers and words here are made up.",
+   "props": ["assets/art/hoop.svg", "assets/art/spool.svg", "assets/art/plane.svg"]},
+  {"type": "takeaways", "points": ["The first thing a reader should know.", "The second thing, with a number.", "The third thing: why it matters."]},
+
+  {"type": "chapter", "title": "Words", "color": "biz"},
+  {"type": "text", "heading": "A subheading", "paragraphs": ["Text can be **bold**, *italic*, or carry a [link](https://www.thecore.in/). A difficult term such as [[working capital|Money a business needs for daily running.]] can be explained in place.", "A second paragraph."]},
+  {"type": "quote", "quote": "The one line readers will remember.", "cite": "Name, role"},
+  {"type": "profile", "label": "In focus", "name": "Person name", "image": "assets/art/chair.svg", "bio": "Two lines about them.", "facts": [{"label": "Company", "value": "Sample Co"}, {"label": "Based in", "value": "Mumbai"}]},
+  {"type": "list", "title": "Three lessons", "items": [{"title": "Start small.", "text": "One line."}, {"title": "Charge fairly.", "text": "One line."}, {"title": "Stay close.", "text": "One line."}]},
+  {"type": "callout", "title": "What is an export house?", "paragraphs": ["Background kept apart from the main story."]},
+  {"type": "qa", "title": "In their words", "items": [{"q": "What was the hardest year?", "a": "The answer."}, {"q": "What would you change?", "a": "Another answer."}]},
+  {"type": "tabs", "title": "Three sides", "items": [{"label": "Product", "paragraphs": ["About the product."]}, {"label": "People", "paragraphs": ["About the people."]}, {"label": "Money", "paragraphs": ["About the money."]}]},
+  {"type": "faq", "title": "Questions readers ask", "items": [{"q": "First question?", "a": "The answer."}, {"q": "Second question?", "a": "The answer."}]},
+
+  {"type": "chapter", "title": "Pictures and media", "color": "tech"},
+  {"type": "split", "side": "left", "image": "assets/art/shirt.svg", "alt": "A shirt", "caption": "Caption", "heading": "Picture and text", "paragraphs": ["The picture stays in view on large screens.", "Text scrolls beside it."]},
+  {"type": "image", "image": "assets/art/runway.svg", "alt": "A runway", "caption": "Full-width picture"},
+  {"type": "gallery", "images": [{"image": "assets/art/hoop.svg", "caption": "First"}, {"image": "assets/art/spool.svg", "caption": "Second"}, {"image": "assets/art/plane.svg", "caption": "Third"}]},
+  {"type": "collage", "images": [{"image": "assets/art/shirt.svg", "caption": "One"}, {"image": "assets/art/swatch.svg", "caption": "Two"}, {"image": "assets/art/tag.svg", "caption": "Three"}]},
+  {"type": "compare", "before": "assets/art/spool.svg", "after": "assets/art/shirt.svg", "caption": "Drag to compare"},
+  {"type": "hotspots", "image": "assets/art/chair.svg", "alt": "A chair", "points": [{"x": 35, "y": 30, "text": "What this part is."}, {"x": 65, "y": 70, "text": "Why it matters."}], "caption": "Tap a number"},
+  {"type": "video", "poster": "assets/art/runway.svg", "caption": "Add \"src\" with an MP4. \"loop\": true autoplays muted."},
+  {"type": "audio", "title": "Podcast episode title"},
+  {"type": "embed", "url": "", "title": "Video title", "caption": "Put the player's https address in \"url\"."},
+
+  {"type": "chapter", "title": "Numbers", "color": "fin"},
+  {"type": "stats", "items": [{"value": 250, "label": "people"}, {"value": 40, "label": "clients"}, {"value": 2012, "label": "founded"}]},
+  {"type": "columns", "title": "Then and now", "items": [{"label": "Then", "heading": "One room", "points": ["Two people", "One client"]}, {"label": "Now", "heading": "Three units", "points": ["250 people", "40 clients"]}]},
+  {"type": "dots", "big": "7 in 10", "title": "A simple proportion", "total": 100, "lit": 70, "note": "Sample"},
+  {"type": "chart", "kind": "share", "title": "Where revenue comes from", "items": [{"label": "Exports", "value": 60}, {"label": "Domestic", "value": 25}, {"label": "Online", "value": 15}], "note": "Sample"},
+  {"type": "chart", "kind": "columns", "title": "Stacked columns", "note": "Sample", "labels": ["2023", "2024", "2025"], "series": [{"name": "Series A", "values": [30, 26, 22]}, {"name": "Series B", "values": [38, 40, 44]}]},
+  {"type": "chart", "kind": "bars", "title": "Top markets", "items": [{"label": "Europe", "value": 45, "display": "45%"}, {"label": "United States", "value": 30, "display": "30%"}, {"label": "Middle East", "value": 25, "display": "25%"}], "note": "Sample"},
+  {"type": "chart", "kind": "line", "title": "Growth over four years", "labels": ["FY23", "FY24", "FY25", "FY26"], "values": [12, 22, 30, 38], "alt": "Rises from 12 to 38", "note": "Sample"},
+  {"type": "table", "title": "Unit by unit", "headings": ["Unit", "People", "Opened"], "rows": [["Andheri", 120, 2012], ["Bhiwandi", 90, 2018], ["Surat", 40, 2023]], "note": "Sample"},
+
+  {"type": "chapter", "title": "Storytelling", "color": "biz"},
+  {"type": "stage", "heading": "Picture stays, story moves", "steps": [{"image": "assets/art/swatch.svg", "alt": "Swatches", "heading": "Step one", "text": "What happened first."}, {"big": "3x", "label": "A big figure can replace the picture", "heading": "Step two", "text": "What changed."}, {"image": "assets/art/scissors.svg", "alt": "Scissors", "heading": "Step three", "text": "Where it led.", "quote": {"text": "A short quote.", "cite": "Name"}}]},
+  {"type": "steps", "title": "How the work gets done", "items": [{"title": "Order", "text": "The brief arrives."}, {"title": "Sample", "text": "A first piece is made."}, {"title": "Ship", "text": "It leaves for the client."}]},
+  {"type": "timeline", "title": "The journey", "events": [{"year": "2012", "title": "Start", "text": "What happened.", "accent": "biz"}, {"year": "2015", "title": "First big order", "text": "What happened.", "accent": "fin"}, {"year": "2019", "title": "New unit", "text": "What happened.", "accent": "tech"}, {"year": "2026", "title": "Today", "text": "What happened.", "accent": "biz"}]},
+
+  {"type": "share"},
+  {"type": "newsletter", "title": "More stories in your inbox", "action": "/newsletter"},
+  {"type": "related", "items": [{"url": "index.html?story=marsil", "image": "assets/art/hoop.svg", "kind": "Long read", "title": "The Marsil Exports story"}, {"url": "builders.html", "image": "assets/art/plane.svg", "kind": "Section", "title": "More from Builders"}]},
+  {"type": "credits", "people": [{"role": "Words", "name": "Name"}, {"role": "Design", "name": "Name"}]}
+ ]
+}

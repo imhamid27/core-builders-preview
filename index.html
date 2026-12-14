@@ -2,29 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/icon-black.svg">
 <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="kit/story.css">
 <title>The Core</title>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body data-story="marsil">
 <header class="top">
   <a class="logo" href="builders.html" aria-label="The Core home"><img src="assets/logo-h-white.svg" alt=""></a>
-  <a class="section" href="builders.html">Builders</a>
+  <a class="section" href="#" hidden></a>
   <div id="segments" aria-hidden="true"></div>
-  <button id="share" type="button">Share</button>
+  <button id="share" type="button" data-share>Share</button>
 </header>
+<div id="progress" aria-hidden="true"></div>
 <main></main>
+<footer class="foot"><div class="wrap"><img src="assets/logo-h-white.svg" alt="The Core"><a href="https://www.thecore.in/" target="_blank" rel="noopener">thecore.in →</a></div></footer>
 <nav id="chapters" aria-label="Chapters" hidden><ol></ol></nav>
 <button id="marker" type="button" aria-label="Chapters" aria-expanded="false"><small>CH</small><b>01</b></button>
+<script src="kit/story.js" data-manual></script>
 <script src="core.js"></script>
-<script>
-document.getElementById('share').onclick = async e => {
-  try { if (navigator.share) await navigator.share({ title: document.title, url: location.href });
-    else { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Link copied'; } } catch {}
-};
-</script>
 </body>
 </html>

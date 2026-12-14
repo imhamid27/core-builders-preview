@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Story component kit — The Core</title>
+<link rel="icon" href="../assets/icon-black.svg">
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="story.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="story.js" defer></script>
+</head>
+<body>
+
+<!-- 01 TOP BAR + READING PROGRESS. Dashes are built from the chapters. -->
+<header class="top">
+  <a class="logo" href="/" aria-label="The Core home"><img src="../assets/logo-h-white.svg" alt=""></a>
+  <span class="section">Builders</span>
+  <div id="segments" aria-hidden="true"></div>
+  <button id="share" type="button" data-share>Share</button>
+</header>
+<div id="progress" aria-hidden="true"></div>
+
+<main>
+
+<!-- 02 HERO -->
+<section class="b b-hero biz">
+  <div class="slab"></div>
+  <div class="props" aria-hidden="true">
+    <img class="prop p0" src="../assets/art/hoop.svg" alt="" data-depth=".12">
+    <img class="prop p1" src="../assets/art/spool.svg" alt="" data-depth=".26">
+    <img class="prop p2" src="../assets/art/tag.svg" alt="" data-depth=".18">
+  </div>
+  <div class="wrap"><div class="copy">
+    <p class="kicker">Component kit · sample content</p>
+    <h1>How a sample company built a <em>big idea</em></h1>
+    <p class="dek">A one or two line summary of the story goes here. Every name and number on this page is made up.</p>
+    <p class="meta"><span>Byline</span><span>8 min read</span><span>Dec 2026</span></p>
+  </div></div>
+</section>
+
+<!-- 03 KEY TAKEAWAYS -->
+<section class="b b-takeaways biz">
+  <div class="col"><div class="takeaways reveal">
+    <p class="kicker">In short</p>
+    <ul>
+      <li>The first thing a busy reader should know.</li>
+      <li>The second thing, with a number if there is one.</li>
+      <li>The third thing: why it matters now.</li>
+    </ul>
+  </div></div>
+</section>
+
+<!-- 04 CHAPTER OPENER. Numbered automatically; colour: biz | fin | tech -->
+<section class="b b-chapter biz" data-title="The beginning">
+  <div class="wrap"><span class="num" aria-hidden="true"></span><p class="kicker"></p><h2>Where it all started</h2></div>
+</section>
+
+<!-- 05 TEXT (drop cap after a chapter, with 06 GLOSSARY TERM) -->
+<section class="b b-text biz">
+  <div class="col">
+    <h2 class="h">A subheading</h2>
+    <p>Body text with <strong>bold</strong>, <em>italic</em> and <a href="#">a link</a>. A difficult word can carry an explanation: <button type="button" class="term" data-tip="A short, plain definition of the word.">working capital</button>.</p>
+    <p>Keep paragraphs short. They read better on phones.</p>
+  </div>
+</section>
+
+<!-- 07 IMAGE + TEXT (add "flip" to put the image on the right) -->
+<section class="b b-split biz">
+  <div class="wrap two">
+    <figure class="reveal"><img src="../assets/art/shirt.svg" alt="Describe the picture" loading="lazy"><figcaption>Caption and credit</figcaption></figure>
+    <div class="copy">
+      <h2 class="h">The picture stays in view</h2>
+      <p>On large screens the image holds its place while this column scrolls.</p>
+      <p>Use it for a product, a portrait or a document.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 PULL QUOTE -->
+<section class="b b-quote biz">
+  <blockquote class="wrap reveal"><p>“The one line readers will remember and share.”</p><cite>Name, role</cite></blockquote>
+</section>
+
+<!-- 09 PROFILE CARD -->
+<section class="b b-profile biz">
+  <div class="wrap"><div class="profile reveal">
+    <img src="../assets/art/chair.svg" alt="Portrait of the founder" loading="lazy">
+    <div>
+      <p class="kicker">The builder</p>
+      <h3>Founder name</h3>
+      <p>Two lines on who they are and why this story is theirs.</p>
+      <dl><dt>Company</dt><dd>Sample Co</dd><dt>Founded</dt><dd>2012</dd><dt>Based in</dt><dd>Mumbai</dd></dl>
+    </div>
+  </div></div>
+</section>
+
+<!-- 10 STAT COUNTERS (data-year stops a year from counting up) -->
+<section class="b b-stats biz">
+  <div class="wrap grid">
+    <div class="stat reveal"><b data-count="250">250</b><span>people employed</span></div>
+    <div class="stat reveal"><b data-count="40">40</b><span>clients</span></div>
+    <div class="stat reveal"><b>2012</b><span>year founded</span></div>
+  </div>
+</section>
+
+<!-- CHAPTER -->
+<section class="b b-chapter fin" data-title="The build">
+  <div class="wrap"><span class="num" aria-hidden="true"></span><p class="kicker"></p><h2>How it was built</h2></div>
+</section>
+
+<!-- 11 SCROLL STAGE. One .shot per li: the screen changes as the text moves. -->
+<section class="b b-stage fin">
+  <div class="wrap">
+    <h2 class="h">Picture stays, story moves</h2>
+    <div class="stage">
+      <div class="screen">
+        <div class="shot on"><img src="../assets/art/swatch.svg" alt="Fabric swatches"></div>
+        <div class="shot"><b>3x</b><span>A big figure can replace the picture</span></div>
+        <div class="shot"><img src="../assets/art/scissors.svg" alt="Scissors"></div>
+      </div>
+      <ol>
+        <li><div class="card"><h3>Step one</h3><p>What happened first.</p></div></li>
+        <li><div class="card"><h3>Step two</h3><p>What changed.</p><blockquote>“A short quote can sit inside a card.”<cite>Name</cite></blockquote></div></li>
+        <li><div class="card"><h3>Step three</h3><p>Where it led.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 12 PROCESS STEPS (the line fills as you scroll) -->
+<section class="b b-steps fin">
+  <div class="col">
+    <h2 class="h">How the work gets done</h2>
+    <ol class="steps">
+      <li><h3>Order</h3><p>The client sends a brief.</p></li>
+      <li><h3>Sample</h3><p>The team makes a first piece.</p></li>
+      <li><h3>Produce</h3><p>The batch is made and checked.</p></li>
+      <li><h3>Ship</h3><p>It leaves for the client.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 13 NUMBERED LIST -->
+<section class="b b-list fin">
+  <div class="col">
+    <h2 class="h">Three lessons</h2>
+    <ol class="numbered">
+      <li><strong>Start small.</strong> One line of explanation.</li>
+      <li><strong>Charge fairly.</strong> One line of explanation.</li>
+      <li><strong>Stay close to customers.</strong> One line of explanation.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 14 CALLOUT / EXPLAINER -->
+<section class="b b-callout fin">
+  <div class="col"><aside class="callout reveal">
+    <p class="kicker">Explainer</p>
+    <h3>What is an export house?</h3>
+    <p>Background a reader may need, kept apart from the main story.</p>
+  </aside></div>
+</section>
+
+<!-- 15 INTERVIEW Q&A -->
+<section class="b b-qa fin">
+  <div class="col">
+    <h2 class="h">In their words</h2>
+    <dl class="qa">
+      <dt>What was the hardest year?</dt><dd>The answer, in the founder's own words.</dd>
+      <dt>What would you do differently?</dt><dd>Another answer.</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- 16 COMPARISON CARDS (2 to 4) -->
+<section class="b b-columns fin">
+  <div class="wrap">
+    <h2 class="h">Then and now</h2>
+    <div class="grid compare">
+      <article class="card reveal"><p class="kicker">Then</p><h3>One room</h3><ul><li>Two people</li><li>One client</li></ul></article>
+      <article class="card reveal"><p class="kicker">Now</p><h3>Three units</h3><ul><li>250 people</li><li>40 clients</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTER -->
+<section class="b b-chapter tech" data-title="The pictures">
+  <div class="wrap"><span class="num" aria-hidden="true"></span><p class="kicker"></p><h2>See it for yourself</h2></div>
+</section>
+
+<!-- 17 FULL-WIDTH IMAGE -->
+<section class="b b-image tech">
+  <figure class="bleed"><img src="../assets/art/runway.svg" alt="Describe the picture" loading="lazy"><figcaption>Caption and credit</figcaption></figure>
+</section>
+
+<!-- 18 GALLERY / CAROUSEL -->
+<section class="b b-gallery tech">
+  <div data-gallery>
+    <div class="track-x" tabindex="0" aria-label="Photo gallery">
+      <figure><img src="../assets/art/hoop.svg" alt="Embroidery hoop" loading="lazy"><figcaption>First picture</figcaption></figure>
+      <figure><img src="../assets/art/spool.svg" alt="Thread spool" loading="lazy"><figcaption>Second picture</figcaption></figure>
+      <figure><img src="../assets/art/plane.svg" alt="Aeroplane" loading="lazy"><figcaption>Third picture</figcaption></figure>
+    </div>
+    <div class="g-nav"><button type="button" data-prev aria-label="Previous picture">←</button><span data-count-label aria-live="polite"></span><button type="button" data-next aria-label="Next picture">→</button></div>
+  </div>
+</section>
+
+<!-- 19 SCRAPBOOK COLLAGE (up to 5) -->
+<section class="b b-collage tech">
+  <div class="wrap"><div class="pile">
+    <figure class="reveal"><img src="../assets/art/shirt.svg" alt="" loading="lazy"><figcaption>Moment one</figcaption></figure>
+    <figure class="reveal"><img src="../assets/art/swatch.svg" alt="" loading="lazy"><figcaption>Moment two</figcaption></figure>
+    <figure class="reveal"><img src="../assets/art/tag.svg" alt="" loading="lazy"><figcaption>Moment three</figcaption></figure>
+  </div></div>
+</section>
+
+<!-- 20 BEFORE / AFTER SLIDER (two pictures of the same size) -->
+<section class="b b-compare tech">
+  <figure class="col">
+    <div class="ba">
+      <img src="../assets/art/spool.svg" alt="Before">
+      <img src="../assets/art/shirt.svg" alt="After">
+      <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+    </div>
+    <figcaption>Drag to compare</figcaption>
+  </figure>
+</section>
+
+<!-- 21 HOTSPOT IMAGE (--x and --y are percentages) -->
+<section class="b b-hotspots tech">
+  <figure class="col">
+    <div class="spots">
+      <img src="../assets/art/chair.svg" alt="Describe the object">
+      <div class="spot" style="--x:35%;--y:30%"><button type="button" aria-expanded="false">1</button><p hidden>What this part is.</p></div>
+      <div class="spot" style="--x:65%;--y:70%"><button type="button" aria-expanded="false">2</button><p hidden>Why it matters.</p></div>
+    </div>
+    <figcaption>Tap a number</figcaption>
+  </figure>
+</section>
+
+<!-- 22 VIDEO (add data-auto with muted loop for silent clips that play in view) -->
+<section class="b b-video tech">
+  <figure class="wrap video">
+    <video controls playsinline preload="none" poster="../assets/art/cover.svg">
+      <!-- <source src="your-video.mp4" type="video/mp4"> -->
+    </video>
+    <figcaption>Add the MP4 file in the source tag.</figcaption>
+  </figure>
+</section>
+
+<!-- 23 AUDIO / PODCAST -->
+<section class="b b-audio tech">
+  <div class="col"><div class="audio">
+    <p class="kicker">Listen</p>
+    <h3>Podcast episode title</h3>
+    <audio controls preload="none"><!-- <source src="episode.mp3" type="audio/mpeg"> --></audio>
+  </div></div>
+</section>
+
+<!-- 24 EMBED (YouTube, map, social). Nothing loads until the reader clicks. -->
+<section class="b b-embed tech">
+  <figure class="wrap video">
+    <div class="embed" data-embed="" data-embed-title="Video title">
+      <button type="button" class="btn">Load video</button>
+    </div>
+    <figcaption>Put the player's embed address in data-embed.</figcaption>
+  </figure>
+</section>
+
+<!-- CHAPTER -->
+<section class="b b-chapter biz" data-title="The numbers">
+  <div class="wrap"><span class="num" aria-hidden="true"></span><p class="kicker"></p><h2>What the numbers say</h2></div>
+</section>
+
+<!-- 25 DOT GRID (built from the data attributes) -->
+<section class="b b-dots biz">
+  <div class="col dotbox reveal">
+    <b class="big">7 in 10</b>
+    <h3>A simple proportion</h3>
+    <div class="dots" role="img" aria-label="70 of 100 highlighted" data-total="100" data-lit="70"></div>
+    <p class="note">Source line</p>
+  </div>
+</section>
+
+<!-- 26 SHARE BAR (values add up to 100) -->
+<section class="b b-chart biz">
+  <figure class="col chart reveal">
+    <h3>Where revenue comes from</h3>
+    <div class="share"><i style="--v:60"></i><i style="--v:25"></i><i style="--v:15"></i></div>
+    <ul class="legend"><li><b>60%</b> Exports</li><li><b>25%</b> Domestic</li><li><b>15%</b> Online</li></ul>
+    <figcaption>Source line</figcaption>
+  </figure>
+</section>
+
+<!-- 27 COLUMN CHART (--v is 0 to 1; stack two <i> for two series) -->
+<section class="b b-chart biz">
+  <figure class="col chart reveal">
+    <h3>Revenue by year, Rs crore</h3>
+    <div class="cols">
+      <div><div class="bar" title="FY23: 12"><i class="s0" style="--v:.3"></i></div><span>FY23</span></div>
+      <div><div class="bar" title="FY24: 22"><i class="s0" style="--v:.55"></i></div><span>FY24</span></div>
+      <div><div class="bar" title="FY25: 30"><i class="s0" style="--v:.75"></i></div><span>FY25</span></div>
+      <div><div class="bar" title="FY26: 38"><i class="s0" style="--v:.95"></i></div><span>FY26</span></div>
+    </div>
+    <figcaption>Source line</figcaption>
+  </figure>
+</section>
+
+<!-- 28 HORIZONTAL BARS (--v is 0 to 100) -->
+<section class="b b-chart biz">
+  <figure class="col chart reveal">
+    <h3>Top markets, share of orders</h3>
+    <ul class="hbars">
+      <li><span>Europe</span><i style="--v:90"></i><b>45%</b></li>
+      <li><span>United States</span><i style="--v:60"></i><b>30%</b></li>
+      <li><span>Middle East</span><i style="--v:50"></i><b>25%</b></li>
+    </ul>
+  </figure>
+</section>
+
+<!-- 29 LINE CHART (drawn from the data attributes) -->
+<section class="b b-chart biz">
+  <figure class="col chart reveal line" data-values="12,22,30,38" data-labels="FY23,FY24,FY25,FY26">
+    <h3>Growth over four years</h3>
+    <svg viewBox="0 0 600 240" role="img" aria-label="Rises from 12 in FY23 to 38 in FY26"></svg>
+    <figcaption>Source line</figcaption>
+  </figure>
+</section>
+
+<!-- 30 DATA TABLE (click a heading to sort) -->
+<section class="b b-table biz">
+  <figure class="col chart">
+    <h3>Unit by unit</h3>
+    <div class="table-scroll">
+      <table data-sortable>
+        <thead><tr><th><button type="button">Unit</button></th><th><button type="button">People</button></th><th><button type="button">Opened</button></th></tr></thead>
+        <tbody>
+          <tr><td>Andheri</td><td>120</td><td>2012</td></tr>
+          <tr><td>Bhiwandi</td><td>90</td><td>2018</td></tr>
+          <tr><td>Surat</td><td>40</td><td>2023</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </figure>
+</section>
+
+<!-- 31 TIMELINE (scrolls sideways on large screens) -->
+<section class="b b-timeline">
+  <div class="pin">
+    <div class="wrap"><h2 class="h">The journey</h2></div>
+    <ol class="track">
+      <li class="biz"><b>2012</b><h3>Start</h3><p>What happened.</p></li>
+      <li class="fin"><b>2015</b><h3>First big order</h3><p>What happened.</p></li>
+      <li class="tech"><b>2019</b><h3>New unit</h3><p>What happened.</p></li>
+      <li class="biz"><b>2022</b><h3>Going abroad</h3><p>What happened.</p></li>
+      <li class="fin"><b>2026</b><h3>Today</h3><p>What happened.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 32 TABS -->
+<section class="b b-tabs biz">
+  <div class="col" data-tabs>
+    <h2 class="h">Three sides of the business</h2>
+    <div role="tablist"><button type="button" role="tab">Product</button><button type="button" role="tab">People</button><button type="button" role="tab">Money</button></div>
+    <div role="tabpanel"><p>About the product.</p></div>
+    <div role="tabpanel"><p>About the people.</p></div>
+    <div role="tabpanel"><p>About the money.</p></div>
+  </div>
+</section>
+
+<!-- 33 ACCORDION / FAQ -->
+<section class="b b-faq biz">
+  <div class="col">
+    <h2 class="h">Questions readers ask</h2>
+    <details><summary>First question?</summary><p>The answer.</p></details>
+    <details><summary>Second question?</summary><p>The answer.</p></details>
+  </div>
+</section>
+
+<!-- 34 SHARE ROW -->
+<section class="b b-share biz">
+  <div class="col share-row">
+    <button type="button" class="btn" data-share>Share this story</button>
+    <button type="button" class="btn" data-copy>Copy link</button>
+  </div>
+</section>
+
+<!-- 35 NEWSLETTER SIGN-UP (point action at your newsletter service) -->
+<section class="b b-newsletter biz">
+  <div class="col"><div class="newsletter">
+    <h2>More builder stories in your inbox</h2>
+    <form action="/newsletter" method="post">
+      <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </div></div>
+</section>
+
+<!-- 36 RELATED STORIES -->
+<section class="b b-related biz">
+  <div class="wrap">
+    <h2 class="h">Read next</h2>
+    <div class="related">
+      <a class="reveal" href="#"><img src="../assets/art/hoop.svg" alt="" loading="lazy"><div><p class="kicker">Long read</p><h3>Next story headline</h3></div></a>
+      <a class="reveal" href="#"><img src="../assets/art/plane.svg" alt="" loading="lazy"><div><p class="kicker">Podcast</p><h3>Another story headline</h3></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- 37 CREDITS -->
+<section class="b b-credits">
+  <div class="col">
+    <dl><div><dt>Words</dt><dd>Name</dd></div><div><dt>Design</dt><dd>Name</dd></div><div><dt>Edited by</dt><dd>Name</dd></div></dl>
+    <a class="back" href="../builders.html">More Builders stories →</a>
+  </div>
+</section>
+
+</main>
+
+<!-- 38 FOOTER -->
+<footer class="foot"><div class="wrap"><img src="../assets/logo-h-white.svg" alt="The Core"><a href="https://www.thecore.in/">thecore.in →</a></div></footer>
+
+<!-- 39 CHAPTER NAVIGATOR. The list is built from the chapters. -->
+<button id="marker" type="button" aria-label="Chapters" aria-expanded="false" aria-controls="chapters"><small>PART</small><b>01</b></button>
+<nav id="chapters" hidden><ol></ol></nav>
+
+</body>
+</html>
